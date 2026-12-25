@@ -260,7 +260,9 @@
    "isbn13": null,
    "status": "read",
    "rating": 3,
-   "reads": [],
+   "reads": [
+    "2026-07-26"
+   ],
    "cover": "covers/gr139957230.jpg",
    "review": "https://diffuser.substack.com/p/the-sea-peoples-are-us",
    "goodreadsId": "139957230",
