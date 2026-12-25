@@ -252,7 +252,7 @@ dialog::backdrop{background:rgba(255,255,255,.82);}
 <dialog id="dlg-gh"><form class="dlg" method="dialog" id="gh-form">
   <div class="topline">Saving changes</div>
   <h2>Connect this browser to GitHub</h2>
-  <p class="dek" style="font-size:10px">Changes save to <b>books.json</b> on the <b>book-tracker</b> branch of raceBannon99/nexus-artifacts. Use a fine-grained personal access token limited to that one repository with "Contents: read and write". The token stays in this browser only and is never put in the page.</p>
+  <p class="dek" style="font-size:10px">Changes save to <b>books.json</b> on the <b>main</b> branch of raceBannon99/book-tracker. Use a fine-grained personal access token limited to that one repository with "Contents: read and write". The token stays in this browser only and is never put in the page.</p>
   <div class="field" style="margin-top:14px"><label for="g-token">Personal access token</label><input id="g-token" type="password" autocomplete="off"></div>
   <div class="field"><label><input type="checkbox" id="g-remember" style="width:auto;margin-right:6px">Remember on this device</label>
     <div class="hint">Unchecked: the token is forgotten when you close the tab.</div></div>
@@ -260,7 +260,7 @@ dialog::backdrop{background:rgba(255,255,255,.82);}
 </form></dialog>
 
 <script>
-const REPO = 'raceBannon99/nexus-artifacts', BRANCH = 'book-tracker', FILE = 'books.json';
+const REPO = 'raceBannon99/book-tracker', BRANCH = 'main', FILE = 'books.json';
 const TOKEN_KEY = 'fpc-book-tracker-token';
 let DATA = null, SHA = null, OPEN = new Set(), LISTS = new Set(), SHOWZERO = false, VIEW = 'years';
 const $ = s => document.querySelector(s);
