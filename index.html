@@ -255,7 +255,7 @@ dialog::backdrop{background:rgba(255,255,255,.82);}
   <p class="dek" style="font-size:10px">Changes save to <b>books.json</b> on the <b>main</b> branch of raceBannon99/book-tracker. Use a fine-grained personal access token limited to that one repository with "Contents: read and write". The token stays in this browser only and is never put in the page.</p>
   <div class="field" style="margin-top:14px"><label for="g-token">Personal access token</label><input id="g-token" type="password" autocomplete="off"></div>
   <div class="field"><label><input type="checkbox" id="g-remember" style="width:auto;margin-right:6px">Remember on this device</label>
-    <div class="hint">Unchecked: the token is forgotten when you close the tab.</div></div>
+    <div class="hint">Ticked: the page stays connected on this browser until you click Forget token. Unticked: it forgets the token when the browser closes.</div></div>
   <div class="dlg-foot"><button type="button" class="btn ox" id="g-forget">Forget token</button><div class="r"><button type="button" class="btn quiet" id="g-cancel">Cancel</button><button type="submit" class="btn">Connect</button></div></div>
 </form></dialog>
 
@@ -286,7 +286,7 @@ async function load(){
       SHA = meta.sha;
       const raw = await gh(`contents/${FILE}?ref=${BRANCH}`, {headers:{'Accept':'application/vnd.github.raw'}});
       DATA = JSON.parse(await raw.text());
-      $('#gh-btn').textContent = 'GitHub connected';
+      $('#gh-btn').textContent = localStorage.getItem(TOKEN_KEY) ? 'GitHub connected · remembered' : 'GitHub connected · this session only';
     } else {
       DATA = await (await fetch(FILE+'?v='+Date.now())).json();
     }
@@ -489,7 +489,7 @@ $('#done-form').onsubmit = async e => {
 };
 
 /* ---------- github dialog ---------- */
-function openGh(){ $('#g-token').value=''; $('#g-remember').checked=!!localStorage.getItem(TOKEN_KEY); $('#dlg-gh').showModal(); }
+function openGh(){ $('#g-token').value=''; $('#g-remember').checked=!sessionStorage.getItem(TOKEN_KEY); $('#dlg-gh').showModal(); }
 $('#gh-btn').onclick = openGh;
 $('#g-cancel').onclick = () => $('#dlg-gh').close();
 $('#g-forget').onclick = () => { localStorage.removeItem(TOKEN_KEY); sessionStorage.removeItem(TOKEN_KEY); $('#gh-btn').textContent='Connect GitHub'; SHA=null; $('#dlg-gh').close(); status('Token forgotten.'); };
