@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-30",
  "ratingKey": [
   "Closed before I finished it",
   "Wasn't great, had some good pieces",
@@ -10235,6 +10235,20 @@
    "review": null,
    "goodreadsId": "6542897",
    "added": "2012-06-09"
+  },
+  {
+   "id": "bmya6w6zo",
+   "added": "2026-12-30",
+   "reads": [],
+   "rating": 0,
+   "title": "Prophecy Prediction, Power, and the Fight for the Future, from Ancient Oracles to AI",
+   "author": "Carissa Véliz",
+   "status": "want",
+   "pages": null,
+   "published": 2026,
+   "priority": "Medium",
+   "notes": "Forecasting",
+   "isbn13": "0385550979"
   }
  ],
  "wantToRead": []
