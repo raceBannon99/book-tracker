@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "ratingKey": [
   "Closed before I finished it",
   "Wasn't great, had some good pieces",
@@ -10249,6 +10249,19 @@
    "priority": "Medium",
    "notes": "Forecasting",
    "isbn13": "0385550979"
+  },
+  {
+   "id": "bmybj7ib6",
+   "added": "2026-12-31",
+   "reads": [],
+   "rating": 0,
+   "title": "Turning the Flywheel",
+   "author": "",
+   "status": "want",
+   "pages": null,
+   "published": null,
+   "priority": "Medium",
+   "notes": ""
   }
  ],
  "wantToRead": []
