@@ -10263,6 +10263,20 @@
    "priority": "Medium",
    "notes": "",
    "isbn13": "0062933809"
+  },
+  {
+   "id": "bmybk631o",
+   "added": "2026-12-31",
+   "reads": [],
+   "rating": 0,
+   "title": "Good to Great",
+   "author": "Jim Collins",
+   "status": "want",
+   "pages": null,
+   "published": null,
+   "priority": "Medium",
+   "notes": "Flywheel Discussion",
+   "isbn13": "9780066620992"
   }
  ],
  "wantToRead": []
